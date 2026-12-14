@@ -92,6 +92,39 @@ footer{text-align:center;font-size:13px;color:#7A857F;padding:26px 18px 34px}
  .offer{padding:40px}
 }
 </style>
+<!-- Meta Pixel — Air Fit landing
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2898320110549848');
+fbq('track', 'PageView');
+fbq('track', 'ViewContent', {
+  content_ids: ['air-fit-50-recetas'],
+  content_type: 'product',
+  value: 7.90,
+  currency: 'USD'
+});
+document.addEventListener('click', function (ev) {
+  var btn = ev.target.closest && ev.target.closest('.btn');
+  if (!btn || !btn.href || btn.href.indexOf('pay.cakto.com.br') === -1) return;
+  fbq('track', 'InitiateCheckout', {
+    content_ids: ['air-fit-50-recetas'],
+    content_type: 'product',
+    value: 7.90,
+    currency: 'USD'
+  });
+}, true);
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2898320110549848&ev=PageView&noscript=1"
+/></noscript>
+<!-- Fim Meta Pixel — Air Fit -->
 </head>
 <body>
 
@@ -224,10 +257,10 @@ footer{text-align:center;font-size:13px;color:#7A857F;padding:26px 18px 34px}
 <section style="background:#fff">
  <div class="w" style="max-width:760px">
   <span class="k">Quién está detrás</span>
-  <h2>Editora FitLow</h2>
+  <h2>[NOMBRE DE LA AUTORA / MARCA]</h2>
   <div class="card" style="display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center">
-   <div style="width:96px;height:96px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900;color:#4ADE80">FL</div>
-   <p>Editora FitLow crea recetarios fitness prácticos para la cocina latinoamericana: recetas pensadas para la air fryer, con ingredientes de supermercado, pasos simples y calorías y macros calculados por porción.</p>
+   <div style="width:96px;height:96px;border-radius:50%;background:var(--vl);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--vd);text-align:center">[FOTO]</div>
+   <p>[1–2 frases reales: quién creó el recetario, su formación o experiencia con alimentación saludable y por qué empezó a cocinar fit en la air fryer.]</p>
   </div>
  </div>
 </section>
@@ -353,7 +386,7 @@ footer{text-align:center;font-size:13px;color:#7A857F;padding:26px 18px 34px}
 </section>
 
 <footer>
- <p>© 2026 Editora FitLow · Todos los derechos reservados.</p>
+ <p>© 2026 Air Fit · Todos los derechos reservados.</p>
  <p style="margin-top:8px">Soporte: <a href="mailto:[TU EMAIL DE SOPORTE]" style="color:#5E7F18">[TU EMAIL DE SOPORTE]</a> · <a href="[LINK POLÍTICA DE PRIVACIDAD]" style="color:#5E7F18">Política de privacidad</a> · <a href="[LINK TÉRMINOS]" style="color:#5E7F18">Términos de uso</a></p>
  <p style="margin-top:12px;font-size:12px;line-height:1.5;max-width:720px;margin-left:auto;margin-right:auto">Este sitio no forma parte de Facebook, Instagram ni Meta Platforms, Inc., y no está respaldado por ellos. Contenido educativo: la información nutricional es aproximada y no reemplaza la orientación de un médico o nutricionista. Los resultados varían según cada persona.</p>
 </footer>
